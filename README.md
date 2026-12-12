@@ -1,6 +1,6 @@
-# YouTube Archetypes: Reach vs. Replay Value (2008–2026)
+YouTube Hits (2008–2026)
 
-![YouTube Archetypes 2x2 Matrix](matrix_2x2.png)
+![Matrix](matrix_2x2.png)
 
 Raw view counts treat a one-time clickbait spike the same as a video people rewatch for decades. Because the YouTube Data API v3 does not expose historical view curves over time, this project uses comment velocity, comment density, and LLM-audited comment sentiment to separate front-loaded virality from lasting replay value across **580 top-viewed videos from 36 creators (2008–2026)**.
 
